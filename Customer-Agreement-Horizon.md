@@ -89,3 +89,32 @@ Cancelaciones de Suscripción: Los usuarios pueden cancelar su suscripción al p
 - Soporte para Plan Premium: Soporte prioritario por correo electrónico y chat.
 
 Para más información o asistencia, contáctanos en: soporte@horizon.com
+
+## 6. Acuerdo de Nivel de Servicio (SLA)
+
+Horizon garantiza un alto nivel de disponibilidad y rendimiento para sus servicios. Este SLA detalla los compromisos de Horizon respecto al tiempo de actividad, la respuesta ante incidencias y las compensaciones aplicables.
+
+### 6.1 Tiempo de Actividad Garantizado
+Horizon se compromete a proporcionar un tiempo de actividad del **99.9% mensual** para los servicios de la plataforma, excluyendo periodos de mantenimiento programado.
+
+### 6.2 Mantenimiento Programado
+- Los periodos de mantenimiento se comunicarán con al menos **48 horas de antelación**.
+- Estos no contarán como tiempo de inactividad a efectos de este SLA.
+
+### 6.3 Respuesta ante Incidencias
+Horizon prioriza las incidencias según su gravedad:
+- **Críticas (Servicio no disponible):** Respuesta en menos de **1 hora**, resolución estimada en **8 horas**.
+- **Altas (Funcionalidad principal afectada):** Respuesta en menos de **4 horas**, resolución estimada en **24 horas**.
+- **Medias (Problemas menores):** Respuesta en menos de **12 horas**, resolución estimada en **3 días hábiles**.
+
+### 6.4 Compensaciones
+En caso de incumplimiento del tiempo de actividad garantizado, Horizon proporcionará compensaciones a los usuarios Premium, en forma de extensiones de suscripción:
+- Tiempo de inactividad superior al garantizado: **1 día adicional por cada 1 hora de inactividad no planificada**.
+
+### 6.5 Exclusiones
+Este SLA no aplicará en caso de:
+- Incumplimientos derivados de fuerza mayor o eventos fuera del control razonable de Horizon.
+- Uso no autorizado o incorrecto de los servicios por parte del usuario.
+- Problemas derivados de terceros, como proveedores de red o integraciones externas.
+
+Para más detalles sobre el SLA o incidencias, contáctanos en: soporte@horizon.com.
