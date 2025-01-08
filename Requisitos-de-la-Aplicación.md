@@ -21,7 +21,7 @@ Por el esfuerzo y la ayuda prestada al resto de compañeros, especial mención a
 | Requisito                                             | Cumplido | Enlace a Pruebas |
 |-------------------------------------------------------|----------|------------------|
 | Tener un frontend común que integre los frontends de cada uno de los microservicios. Cada pareja debe ocuparse, al menos, de la parte específica de su microservicio en el frontend común.  | ✅|[FRONTEND](https://github.com/HorizonClouds/horizon-frontend/tree/main)                  |
-| Realizar pruebas de integración automatizadas con los otros microservicios utilizando el sistema de integración continua.                            | ✅       |                  |
+| Realizar pruebas de integración automatizadas con los otros microservicios utilizando el sistema de integración continua.                            | ✅       | [workflows](https://github.com/HorizonClouds/horizon-infrastructure/tree/main/.github/workflows) [tests](https://github.com/HorizonClouds/horizon-infrastructure/tree/main/docker-horizon/tests)                 |
 | Hacer uso de un API Gateway con funcionalidad avanzada como un mecanismo de throttling o de autenticación. | ✅|[API-GATEWAY](https://github.com/HorizonClouds/api-gateway)                  |
 |Hacer uso de un sistema de comunicación asíncrono mediante un sistema de cola de mensajes para todos los microservicios. Si no es para todos, debe justificarse de forma razonada.                    | ✅|[LOGGER](https://github.com/HorizonClouds/logger)                  |
 
