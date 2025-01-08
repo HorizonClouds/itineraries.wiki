@@ -686,3 +686,8 @@ Con allowed services se ha asegurado que solo los servicios autorizados puedan a
   * En el archivo `config.js`, se define la lista de servicios permitidos a través de la variable `allowedServices`. Esta variable es crucial para validar las solicitudes entrantes y asegurar que solo los servicios autorizados tengan acceso a la API. En nuestro caso, el microservicio de climatología solo puede ser utilizado por el microservicio de Itinerario.
 
   * En el archivo `auth.js`, se implementa un sistema de autenticación basado en tokens JWT (JSON Web Token) para verificar si el servicio que hace la solicitud está autorizado. En este archivo, se realiza la validación del token de autorización y se comprueba que el `serviceId` dentro del token esté incluido en la lista de servicios permitidos (`allowedServicesArray`).
+
+## Análisis de los esfuerzos 
+
+Para el análisis y control de los esfuerzos se ha usado Clockify. Para ver el análsis de forma detallada puede acceder al siguiente enlaces:
+[Clockify](https://app.clockify.me/shared/677dfb67060a2a4e14186ff2)
