@@ -342,19 +342,19 @@ A continuación se presenta una tabla resumen con los requisitos cumplidos y los
 
 | Requisito                                             | Cumplido | Enlace a Pruebas |
 |-------------------------------------------------------|----------|------------------|
-| API REST con métodos GET, POST, PUT, DELETE y códigos de estado adecuados | ✅| [itineraryService.js](src/services/itineraryService.js) [standardResponseMiddleware.js](https://github.com/HorizonClouds/itineraries/blob/develop/src/middlewares/standardResponseMiddleware.js)                 | 
-| Mecanismo de autenticación                            | ✅|[authMiddelwares.js](src/middlewares/authMiddelwares.js) [auth.js](src/middlewares/auth.js)                 |
-| Frontend para realizar todas las operaciones de la API | ✅|  [swagger.js](src/swagger.js)                |
+| API REST con métodos GET, POST, PUT, DELETE y códigos de estado adecuados | ✅| [itineraryService.js](https://github.com/HorizonClouds/itineraries/blob/main/src/services/meteoService.js) [standardResponseMiddleware.js](https://github.com/HorizonClouds/itineraries/blob/develop/src/middlewares/standardResponseMiddleware.js)                 | 
+| Mecanismo de autenticación                            | ✅|[authMiddelwares.js](https://github.com/HorizonClouds/itineraries/blob/main/src/middlewares/authMiddelwares.js) [auth.js](https://github.com/HorizonClouds/meteo/blob/main/src/middlewares/auth.js)                 |
+| Frontend para realizar todas las operaciones de la API | ✅|  [swagger.js](https://github.com/HorizonClouds/itineraries/blob/main/src/swagger.js)                |
 | Despliegue accesible desde la nube                    | ✅       | docker-compose |
-| API accesible con versionado                          | ✅|[itineraryRoute.js](src/routes/itineraryRoute.js)  [itineraries-oas.yaml](src/api/v1/itineraries-oas.yaml) [meteoRoute.js](src/routes/meteoRoute.js)[meteo-oas.yaml](src/api/v1/meteo-oas.yaml)             |
-| Documentación de operaciones API (petición y respuesta) | ✅|  [itineraryValidator.js](src/middlewares/itineraryValidator.js)[itineraryRoute.js](src/routes/itineraryRoute.js)               |
-| Persistencia con MongoDB o NoSQL                      | ✅| [itineraryModel.js](src/db/models/itineraryModel.js) [connection.js](src/db/connection.js)                |
-| Validación pre-guardado en DB (ej. mongoose)          | ✅|[itineraryModel.js](src/db/models/itineraryModel.js)                  |
+| API accesible con versionado                          | ✅|[itineraryRoute.js](https://github.com/HorizonClouds/itineraries/blob/main/src/routes/itineraryRoute.js)  [itineraries-oas.yaml](https://github.com/HorizonClouds/itineraries/blob/main/src/api/v1/itineraries-oas.yaml) [meteoRoute.js](https://github.com/HorizonClouds/meteo/blob/main/src/routes/meteoRoute.js)[meteo-oas.yaml](https://github.com/HorizonClouds/meteo/blob/main/src/api/v1/meteo-oas.yaml)             |
+| Documentación de operaciones API (petición y respuesta) | ✅|  [itineraryValidator.js](https://github.com/HorizonClouds/itineraries/blob/main/src/middlewares/itineraryValidator.js)[itineraryRoute.js](https://github.com/HorizonClouds/itineraries/blob/main/src/routes/itineraryRoute.js)               |
+| Persistencia con MongoDB o NoSQL                      | ✅| [itineraryModel.js](https://github.com/HorizonClouds/itineraries/blob/main/src/db/models/itineraryModel.js) [connection.js](https://github.com/HorizonClouds/itineraries/blob/main/src/db/connection.js)                |
+| Validación pre-guardado en DB (ej. mongoose)          | ✅|[itineraryModel.js](https://github.com/HorizonClouds/itineraries/blob/main/src/db/models/itineraryModel.js)                  |
 | Código fuente en GitHub usando GitHub Flow            | ✅| [develop](https://github.com/HorizonClouds/itineraries/tree/develop) [main](https://github.com/HorizonClouds/itineraries/tree/main)                |
 | Integración continua con GitHub Actions (cada commit) | ✅       |  [integración continua](https://github.com/HorizonClouds/itineraries/actions)                |
-| Imagen Docker del proyecto                            | ✅|[docker.yml](.github/workflows/docker.yml) [Dockerfile](Dockerfile)                  |
+| Imagen Docker del proyecto                            | ✅|[docker.yml](https://github.com/HorizonClouds/itineraries/blob/main/.github/workflows/docker.yml) [Dockerfile](https://github.com/HorizonClouds/itineraries/blob/main/Dockerfile)                  |
 | Pruebas (positivas y negativas) funciones backend     | ✅|[itinerary.test.js](tests/component/itinerary.test.js)                  |
-| Pruebas de integración con la base de datos           | ✅|[itinerary.test.js](tests/component/itinerary.test.js) [itineraryService.js](src/services/itineraryService.js) [itineraryModel.js](src/db/models/itineraryModel.js)                   |
+| Pruebas de integración con la base de datos           | ✅|[itinerary.test.js](https://github.com/HorizonClouds/itineraries/blob/main/tests/integration/itinerary.test.js) [itineraryService.js](https://github.com/HorizonClouds/itineraries/blob/main/src/services/itineraryService.js) [itineraryModel.js](https://github.com/HorizonClouds/itineraries/blob/main/src/db/models/itineraryModel.js)                   |
 
 De cada uno de los requisitos se presenta a continuación la justificación detallada del cumplimiento del mismo: 
 
@@ -545,13 +545,13 @@ A continuación se presenta una tabla resumen con los requisitos cumplidos y los
 | Frontend con rutas y navegación (I,C) | ✅|      | 
 | Pruebas en la interfaz de usuario | NO|      | 
 | Patrón "Materialized View"| NO| |
-| Caché o mecanismo de optimización de acceso a datos (C)| ✅|[cacheService.js](src/services/cacheService.js) [config.js](src/config.js) |
-| Consumo de API externa o almacenamiento en cloud como Amazon S3 (C) | ✅|[config.js](src/config.js) [swagger.js](src/swagger.js)   |
-| Mecanismo de autenticación con JWT (I,C)    | ✅       |Itinerario: [authMiddelwares.js](src/middlewares/authMiddelwares.js) Climatología: [auth.js](src/middlewares/auth.js)                 |
-| Implementación de "Circuit Breaker" (C)  | ✅| [circuitBreaker.js](src/utils/circuitBreaker.js) [config.js](src/config.js)|
+| Caché o mecanismo de optimización de acceso a datos (C)| ✅|[cacheService.js](https://github.com/HorizonClouds/meteo/blob/main/src/services/cacheService.js) [config.js](https://github.com/HorizonClouds/meteo/blob/main/src/config.js) |
+| Consumo de API externa o almacenamiento en cloud como Amazon S3 (C) | ✅|[config.js](https://github.com/HorizonClouds/meteo/blob/main/src/config.js) [swagger.js](https://github.com/HorizonClouds/meteo/blob/main/src/swagger.js)   |
+| Mecanismo de autenticación con JWT (I,C)    | ✅       |Itinerario: [authMiddelwares.js](https://github.com/HorizonClouds/itineraries/blob/main/src/middlewares/authMiddelwares.js) Climatología: [auth.js](https://github.com/HorizonClouds/meteo/blob/main/src/middlewares/auth.js)                 |
+| Implementación de "Circuit Breaker" (C)  | ✅| [circuitBreaker.js](https://github.com/HorizonClouds/meteo/blob/main/src/utils/circuitBreaker.js) [config.js](https://github.com/HorizonClouds/meteo/blob/main/src/config.js)|
 |Microservicio adicional con arquitectura serverless (Functions-as-aService)|NO||
-| Gestión de capacidad con throttling o feature toggles (I) | ✅|  [config.js](src/config.js) [rateLimiter.js](src/utils/rateLimiter.js)    |
-| Extensión acordada con profesor (I,C)| ✅| Allowed Services:[config.js](src/config.js) [auth.js](src/middlewares/auth.js)  Rate Limit: [forecastController.js](src/controllers/forecastController.js) [logger.js](src/utils/logger.js) [rateLimiter.js](src/utils/rateLimiter.js) |
+| Gestión de capacidad con throttling o feature toggles (I) | ✅|  [config.js](src/config.js) [rateLimiter.js](https://github.com/HorizonClouds/meteo/blob/main/src/utils/rateLimiter.js)    |
+| Extensión acordada con profesor (I,C)| ✅| Allowed Services:[config.js](https://github.com/HorizonClouds/meteo/blob/main/src/config.js) [auth.js](https://github.com/HorizonClouds/meteo/blob/main/src/middlewares/auth.js)  Rate Limit: [forecastController.js](https://github.com/HorizonClouds/meteo/blob/main/src/controllers/forecastController.js) [logger.js](https://github.com/HorizonClouds/meteo/blob/main/src/utils/logger.js) [rateLimiter.js](https://github.com/HorizonClouds/meteo/blob/main/src/utils/rateLimiter.js) |
          
 
 De cada uno de los requisitos se presenta a continuación la justificación detallada del cumplimiento del mismo: 
