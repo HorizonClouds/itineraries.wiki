@@ -345,7 +345,7 @@ A continuación se presenta una tabla resumen con los requisitos cumplidos y los
 | API REST con métodos GET, POST, PUT, DELETE y códigos de estado adecuados | ✅| [itineraryService.js](src/services/itineraryService.js) [standardResponseMiddleware.js](https://github.com/HorizonClouds/itineraries/blob/develop/src/middlewares/standardResponseMiddleware.js)                 | 
 | Mecanismo de autenticación                            | ✅|[authMiddelwares.js](src/middlewares/authMiddelwares.js) [auth.js](src/middlewares/auth.js)                 |
 | Frontend para realizar todas las operaciones de la API | ✅|  [swagger.js](src/swagger.js)                |
-| Despliegue accesible desde la nube                    | ✅       |                  |
+| Despliegue accesible desde la nube                    | ✅       | docker-compose |
 | API accesible con versionado                          | ✅|[itineraryRoute.js](src/routes/itineraryRoute.js)  [itineraries-oas.yaml](src/api/v1/itineraries-oas.yaml) [meteoRoute.js](src/routes/meteoRoute.js)[meteo-oas.yaml](src/api/v1/meteo-oas.yaml)             |
 | Documentación de operaciones API (petición y respuesta) | ✅|  [itineraryValidator.js](src/middlewares/itineraryValidator.js)[itineraryRoute.js](src/routes/itineraryRoute.js)               |
 | Persistencia con MongoDB o NoSQL                      | ✅| [itineraryModel.js](src/db/models/itineraryModel.js) [connection.js](src/db/connection.js)                |
@@ -428,14 +428,15 @@ El frontend es la interfaz visible que permite a los usuarios interactuar con la
   * El archivo `itineraries-oas.yml` es el archivo que define los endpoints y las operaciones de la API de itinerarios. Este archivo sigue el estándar OpenAPI 3.0 y está diseñado para ser compatible con la configuración de Swagger que mencionamos anteriormente. Esto permite que las operaciones de la API estén bien definidas y sean accesibles desde Swagger UI. 
  * El archivo `authMiddleware.js` incluye funciones de middleware que aseguran que los usuarios estén autenticados y tengan el plan adecuado para acceder a ciertos recursos. Esto es importante para controlar el acceso a la API, especialmente para los endpoints que requieren niveles específicos de autorización (como el acceso a itinerarios avanzados o profesionales). 
 
-_### 4. Despliegue accesible desde la nube ()_
+### 4. Despliegue accesible desde la nube ()
 
-Un despliegue en la nube hace que el proyecto sea accesible desde cualquier lugar y garantiza escalabilidad. Plataformas como AWS, Azure o Heroku suelen utilizarse para esta tarea.
+El Despliegue no ha podido terminar de realizarse ya que los equipos han tardado demasiado en integrarse. 
+
 * Evidencias:
 
 ### 5. API accesible con versionado (**I,C**)
 
-El versionado en la API asegura la compatibilidad a lo largo del tiempo y permite implementar cambios sin afectar a usuarios de versiones anteriores.En este proyecto, la API está versionada usando un esquema basado en el prefijo de la ruta, asegurando que los clientes puedan consumir recursos de manera predecible.
+El versionado en la API asegura la compatibilidad a lo largo del tiempo y permite implementar cambios sin afectar a usuarios de versiones anteriores. En este proyecto, la API está versionada usando un esquema basado en el prefijo de la ruta, asegurando que los clientes puedan consumir recursos de manera predecible.
 
 * Evidencias:
 
