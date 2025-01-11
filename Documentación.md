@@ -2,6 +2,8 @@
 
 La aplicación Horizon, y, concretamente, los microservicios de Itinerarios y Climatología, se presenta en un nivel avanzado para un 10, cumpliendo con todos los requisitos de un microservicio avanzado y una aplicación completa basada en microservicios. Ambos microservicios implementan una API REST funcional con autenticación JWT, pruebas de componentes e integración, y características avanzadas como Circuit Breaker, throttling y feature toggles. Además, se integra un API Gateway y se asegura la escalabilidad y disponibilidad del sistema. La aplicación tiene un frontend común, y se han realizado pruebas automatizadas para garantizar la interoperabilidad entre los microservicios, asegurando una arquitectura robusta y escalable.
 
+Debido a las diferencias de conocimiento sobre la asignatura dentro del equipo, se optó por utilizar pair programming para mejorar la eficiencia. Esta metodología nos ha permitido reducir errores y acelerar la resolución de los problemas. Trabajar juntos en la mayoría de las tareas ha resultado ser mucho más efectivo que hacerlo de manera individual.
+
 
 ## Microservicio de Itinerarios
 
