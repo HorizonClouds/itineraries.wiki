@@ -345,7 +345,7 @@ A continuación se presenta una tabla resumen con los requisitos cumplidos y los
 | API REST con métodos GET, POST, PUT, DELETE y códigos de estado adecuados | ✅| [itineraryService.js](https://github.com/HorizonClouds/itineraries/blob/main/src/services/meteoService.js) [standardResponseMiddleware.js](https://github.com/HorizonClouds/itineraries/blob/develop/src/middlewares/standardResponseMiddleware.js)                 | 
 | Mecanismo de autenticación                            | ✅|[authMiddelwares.js](https://github.com/HorizonClouds/itineraries/blob/main/src/middlewares/authMiddelwares.js) [auth.js](https://github.com/HorizonClouds/meteo/blob/main/src/middlewares/auth.js)                 |
 | Frontend para realizar todas las operaciones de la API | ✅|  [swagger.js](https://github.com/HorizonClouds/itineraries/blob/main/src/swagger.js)                |
-| Despliegue accesible desde la nube                    | ✅       | docker-compose |
+| Despliegue accesible desde la nube                    | ✅       | [horizon-infrastructure](https://github.com/HorizonClouds/horizon-infrastructure/tree/main/docker-horizon) [horizon-frontend](https://github.com/HorizonClouds/horizon-frontend/tree/main/src) |
 | API accesible con versionado                          | ✅|[itineraryRoute.js](https://github.com/HorizonClouds/itineraries/blob/main/src/routes/itineraryRoute.js)  [itineraries-oas.yaml](https://github.com/HorizonClouds/itineraries/blob/main/src/api/v1/itineraries-oas.yaml) [meteoRoute.js](https://github.com/HorizonClouds/meteo/blob/main/src/routes/meteoRoute.js)[meteo-oas.yaml](https://github.com/HorizonClouds/meteo/blob/main/src/api/v1/meteo-oas.yaml)             |
 | Documentación de operaciones API (petición y respuesta) | ✅|  [itineraryValidator.js](https://github.com/HorizonClouds/itineraries/blob/main/src/middlewares/itineraryValidator.js)[itineraryRoute.js](https://github.com/HorizonClouds/itineraries/blob/main/src/routes/itineraryRoute.js)               |
 | Persistencia con MongoDB o NoSQL                      | ✅| [itineraryModel.js](https://github.com/HorizonClouds/itineraries/blob/main/src/db/models/itineraryModel.js) [connection.js](https://github.com/HorizonClouds/itineraries/blob/main/src/db/connection.js)                |
@@ -430,9 +430,9 @@ El frontend es la interfaz visible que permite a los usuarios interactuar con la
 
 ### 4. Despliegue accesible desde la nube ()
 
-El Despliegue no ha podido terminar de realizarse ya que los equipos han tardado demasiado en integrarse. 
+El despliegue accesible desde la nube garantiza la disponibilidad y escalabilidad de los servicios, permitiendo su uso desde cualquier ubicación y optimizando la infraestructura para adaptarse a demandas variables. En este proyecto, se utilizó una combinación de Kubernetes y Docker Compose para la gestión de los contenedores y la orquestación de servicios, asegurando una implementación eficiente y modular.
 
-* Evidencias:
+Sin embargo, debido a las limitaciones de espacio en la suscripción a los servicios en la nube, no fue posible desplegar la totalidad de los microservicios planificados. Para mitigar esta restricción, se implementó un workaround utilizando MongoDB en memoria, lo que permitió continuar con el desarrollo y las pruebas sin comprometer la funcionalidad principal.
 
 ### 5. API accesible con versionado (**I,C**)
 
